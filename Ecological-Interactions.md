@@ -2,6 +2,9 @@ Ecological interactions for the Scratchpads are provided by the EcoInt module, w
 
 ### Roadmap
 [Initial Release](https://github.com/NaturalHistoryMuseum/scratchpads2/milestones/ecological-interactions%20(Initial%20Release)):
+
+Provide functionality needed by current NHM Science Apps and phthiraptera.info
+
 * Record interactions (taxon/specimen to taxon/specimen)
 * Record type of interaction, with reference and other metadata
 
