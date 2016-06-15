@@ -1,5 +1,17 @@
 Ecological interactions for the Scratchpads are provided by the EcoInt module, which allows for relationships between taxa and/or specimens to be recorded.
 
+### Roadmap
+Initial release:
+* Record interactions (taxon/specimen to taxon/specimen)
+* Record type of interaction, with reference and other metadata
+
+Export release:
+* Allow export of data in a form that can be ingested by GloBi (Scratchpads in general)
+* Allow export of data in a form that can be ingested by NHm Interactions Bank (NHM Scratchpads)
+
+Future releases:
+* Allow biotic-nonbiotic interactions to be recorded (e.g. domiciliary pests)
+
 ### Overview
 * Interactions are recorded using the 'ecological_inetractions' node type.
 * The search page is a custom Solr search page with facets added via the 'interactions' Context.
