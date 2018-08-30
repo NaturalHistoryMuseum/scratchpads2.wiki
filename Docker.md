@@ -1,4 +1,4 @@
-# Install Docker
+# Install Docker (Centos 7)
 
 ## Step 1 — Installing Docker
 
