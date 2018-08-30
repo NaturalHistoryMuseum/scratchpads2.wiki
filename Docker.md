@@ -10,33 +10,33 @@ $ sudo yum install -y yum-utils device-mapper-persistent-data lvm2
 
 Configure the docker-ce repo:
 
-`
+```
 $ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
-`
+```
 
 Install docker-ce:
 
-`
+```
 $ sudo yum install docker-ce
-`
+```
 
 ## Step 2 — Installing Docker Compose
 
 First, install python-pip as prerequisite:
 
-`
+```
 $ sudo yum install epel-release
 $ sudo yum install -y python-pip
-`
+```
 
 Then install Docker Compose:
 
-`
+```
 $ sudo pip install docker-compose
-`
+```
 
 You will also need to upgrade your Python packages on CentOS 7 to get docker-compose to run successfully:
 
-`
+```
 $ sudo yum upgrade python*
-`
+```
