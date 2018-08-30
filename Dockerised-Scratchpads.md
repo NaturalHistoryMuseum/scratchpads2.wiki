@@ -1,0 +1,1 @@
+# Installing standalone Scratchpad, using Docker container.
