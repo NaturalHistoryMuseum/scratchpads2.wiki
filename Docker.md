@@ -20,6 +20,22 @@ Install docker-ce:
 $ sudo yum install docker-ce
 ```
 
+Add your user to the docker group with the following command.
+
+```
+sudo usermod -aG docker $(whoami)
+```
+
+Set Docker to start automatically at boot time:
+```
+sudo systemctl enable docker.service
+```
+
+Finally, start the Docker service:
+```
+sudo systemctl start docker.service
+```
+
 ## Step 2 — Installing Docker Compose
 
 First, install python-pip as prerequisite:
