@@ -4,7 +4,7 @@ This chapter is a tutorial on how to install Scratchpads with Docker Compose. Th
 
 ## Step 1 — Install Docker & Docker Compose
 
-For Centos 7, please follow the instructions at [[Install Docker & Docker Compose - Centos 7|Install Docker & Docker Compose - Centos 7]]
+For Centos 7, please follow the instructions at [[Install Docker and Docker Compose (Centos 7)|Install Docker and Docker Compose (Centos 7)]]
 
 For Ubuntu, install Docker following the official [Docker CE](https://docs.docker.com/install/linux/docker-ce/ubuntu/) and [Docker Compose](https://docs.docker.com/compose/install/) installation guidelines.
 
