@@ -32,3 +32,9 @@ make build
 ```
 make up
 ```
+
+This installation includes [Drush](https://github.com/drush-ops/drush), a command line interface for Drupal. You can access it at:
+```
+make drush --help
+```
+
