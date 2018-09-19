@@ -1,9 +1,9 @@
 Deciding where to start with your site may be a little daunting, but with a little preparation you can build your site very quickly.
 
 Most Scratchpad sites fall into three groups:
-*Single groups of organisms/taxa like [http://cypripedioideae.e-monocot.org/ Slipper Orchids]
-*Regionally based groups like [http://westpalbees.myspecies.info/ Palaearctic Bees]
-*Societies like [http://ihs.myspecies.info/ The International Heteropterists' Society]
+*Single groups of organisms/taxa like [http://cypripedioideae.e-monocot.org/](Slipper Orchids)
+*Regionally based groups like [http://westpalbees.myspecies.info/](Palaearctic Bees)
+*Societies like [http://ihs.myspecies.info/](The International Heteropterists' Society)
 
 You may find your site will belong to one of these groups or will include parts from different groups.
 
@@ -13,12 +13,12 @@ Most sites will require the following files or information before creating a sit
 *Front page text (a couple of paragraphs)
 *A page of information about the site (e.g. its aims/purpose, associated projects)
 *A [[logo]] or suitable image for the header
-'''Note''': Preparing a taxonomy can be useful when preparing for a site but you will need an up-to-date template. You can get a template and test a taxonomy on the [http://sandbox.scratchpads.eu/ Sandbox site].
+'''Note''': Preparing a taxonomy can be useful when preparing for a site but you will need an up-to-date template. You can get a template and test a taxonomy on the [http://sandbox.scratchpads.eu](Sandbox site).
 
 From here you have everything to make your initial site.
 
 ==Signing up for a site==
-You can [http://get.scratchpads.eu/ sign up for a site] at our [http://scratchpads.eu/ scratchpads.eu website] or if you want to test your content and experiment before signing up for a site, you can use the [http://sandbox.scratchpads.eu/ Sandbox site].
+You can [http://get.scratchpads.eu](sign up for a site) at our [http://scratchpads.eu/](scratchpads.eu website) or if you want to test your content and experiment before signing up for a site, you can use the [http://sandbox.scratchpads.eu/](Sandbox site).
 
 Once you have applied you should usually get an email within 15 minutes to confirm site creation and provide a one-time access link.
 
