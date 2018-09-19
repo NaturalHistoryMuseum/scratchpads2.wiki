@@ -6,8 +6,11 @@ Welcome to the scratchpads2 wiki!
 [[Get started guide|Get started guide]]
 
 
+## Hosting your own Scratchpads
 
+The easiest way to host your own Scratchpad is with the included Docker Compose configuration.
 
+See [[Installing Scratchpads with Docker Compose.|Installing Scratchpads with Docker Compose]]
 
 ### General functionality (all Scratchpads)
 * [Ecological Interactions](https://github.com/NaturalHistoryMuseum/scratchpads2/wiki/Ecological-Interactions)
