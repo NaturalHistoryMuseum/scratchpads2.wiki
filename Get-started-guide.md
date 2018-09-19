@@ -2,7 +2,7 @@ Deciding where to start with your site may be a little daunting, but with a litt
 
 Most Scratchpad sites fall into three groups:
 * Single groups of organisms/taxa like  [Slipper Orchid](http://cypripedioideae.e-monocot.org/)
-* Regionally based groups like [Palaearctic Bees](http://westpalbees.myspecies.info/])
+* Regionally based groups like [Palaearctic Bees](http://westpalbees.myspecies.info/)
 * Societies like [The International Heteropterists' Society](http://ihs.myspecies.info/)
 
 
