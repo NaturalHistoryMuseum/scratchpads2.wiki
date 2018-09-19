@@ -1,19 +1,21 @@
 Deciding where to start with your site may be a little daunting, but with a little preparation you can build your site very quickly.
 
 Most Scratchpad sites fall into three groups:
-*Single groups of organisms/taxa like [http://cypripedioideae.e-monocot.org/](Slipper Orchids)
-*Regionally based groups like [http://westpalbees.myspecies.info/](Palaearctic Bees)
-*Societies like [http://ihs.myspecies.info/](The International Heteropterists' Society)
+* Single groups of organisms/taxa like  [Slipper Orchid](http://cypripedioideae.e-monocot.org/)
+* Regionally based groups like [Palaearctic Bees](http://westpalbees.myspecies.info/])
+* Societies like [The International Heteropterists' Society](http://ihs.myspecies.info/)
+
+
 
 You may find your site will belong to one of these groups or will include parts from different groups.
 
 ==Preparing for site creation==
 Most sites will require the following files or information before creating a site:
-*A selection of images, ideally including four horizontal/landscape images to use on the front page (see the example sites above)
-*Front page text (a couple of paragraphs)
-*A page of information about the site (e.g. its aims/purpose, associated projects)
-*A [[logo]] or suitable image for the header
-'''Note''': Preparing a taxonomy can be useful when preparing for a site but you will need an up-to-date template. You can get a template and test a taxonomy on the [http://sandbox.scratchpads.eu](Sandbox site).
+* A selection of images, ideally including four horizontal/landscape images to use on the front page (see the example sites above)
+* Front page text (a couple of paragraphs)
+* A page of information about the site (e.g. its aims/purpose, associated projects)
+* A [[logo]] or suitable image for the header
+'''Note''': Preparing a taxonomy can be useful when preparing for a site but you will need an up-to-date template. You can get a template and test a taxonomy on the [Sandbox site](http://sandbox.scratchpads.eu).
 
 From here you have everything to make your initial site.
 
@@ -28,6 +30,3 @@ If you have not received an email within a couple of hours check your spam/junk 
 Exactly how you create your site will depend on its purpose.
 
 Most first-time users will find the [[Introduction_to_basic_Scratchpad_training_course|Basic Training course]] useful.
-
-[[Category: Basic training]]
-[[Category: Easy]]
