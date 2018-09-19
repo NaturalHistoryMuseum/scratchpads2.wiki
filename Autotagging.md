@@ -6,5 +6,7 @@ Once you have added terms to a biological classification, new content will be au
 
 -   Click on _Structure_ in the [Admin menu](glossary-glossary-adminmenu) and click on Content types.![Content types administration page](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/ContentTypes.jpg "fig:Content types administration page")
 -   Click on the edit link for the content type, e.g. for taxon description.![Edit content type administration page](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/EditContentType.jpg "fig:Edit content type administration page")
--   Click on the vertical Tag options tab near the bottom.![Tag options on the edit content type administration page](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/EditContentTypeVoc.jpg "fig:Tag options on the edit content type administration page")
+-   Click on the vertical Tag options tab near the bottom.
+    
+     ![Tag options on the edit content type administration page](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/EditContentTypeVoc.jpg "fig:Tag options on the edit content type administration page")
 -   Unselect (Control+Click on PC) all classifications/vocabularies in the 'Vocabularies' box close to the bottom of the page. Save.
