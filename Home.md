@@ -8,7 +8,7 @@ Welcome to the scratchpads2 wiki!
 
 ## Hosting your own Scratchpads
 
-The easiest way to host your own Scratchpad is with the included Docker Compose configuration.
+The easiest way to host your own standalone Scratchpad is with the included Docker Compose configuration.
 
 See [[Installing Scratchpads with Docker Compose.|Installing Scratchpads with Docker Compose]]
 
