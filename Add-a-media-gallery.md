@@ -30,4 +30,3 @@ Instructions
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/MediaGallery2.jpg"  alt="" width="400" />
 
-[Category: Basic training](category--basic-training) [Category: Media](category--media) [Category: Easy](category--easy) [Category: Up to date](category--up-to-date)
