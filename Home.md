@@ -1,5 +1,14 @@
 Welcome to the scratchpads2 wiki!
 
+
+## Getting Started & Training Manuals
+
+[[|Get started guide]]
+
+
+
+
+
 ### General functionality (all Scratchpads)
 * [Ecological Interactions](https://github.com/NaturalHistoryMuseum/scratchpads2/wiki/Ecological-Interactions)
 
