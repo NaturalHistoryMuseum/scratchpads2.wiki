@@ -3,7 +3,7 @@ Welcome to the scratchpads2 wiki!
 
 ## Getting Started & Training Manuals
 
-[[|Get started guide]]
+[[Get started guide|Get started guide]]
 
 
 
