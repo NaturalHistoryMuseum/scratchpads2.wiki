@@ -4,4 +4,4 @@ This video will guide you through the process of adding references to your Scrat
 
 ### See also
  - [Adding references](add literature)
- - [Citing references](citing-references.md)
+ - [Citing references](citing-references)
