@@ -38,10 +38,14 @@ $ sudo systemctl start docker.service
 
 ## Step 2 — Install Docker Compose
 
-First, install python-pip as prerequisite:
-
+Install Extra Packages for Enterprise Linux
 ```
 $ sudo yum install epel-release
+```
+
+Install python-pip
+
+```
 $ sudo yum install -y python-pip
 ```
 
