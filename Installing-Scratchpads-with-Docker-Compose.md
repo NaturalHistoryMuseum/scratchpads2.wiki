@@ -14,5 +14,21 @@ For Ubuntu, install Docker following the official [Docker CE](https://docs.docke
 Either clone the Scratchpads project or [download a release >= 2.9.2](https://github.com/NaturalHistoryMuseum/scratchpads2/releases) from Github.
 
 ```
-git clone https://github.com/NaturalHistoryMuseum/scratchpads2.git /var/lib/
+git clone https://github.com/NaturalHistoryMuseum/scratchpads2.git /var/lib/scratchpads2
+```
+
+## Step 3 — Update environment variables
+
+Copy /var/lib/scratchpads2.env.template to /var/lib/scratchpads2/.env and set passwords and other sensitive or customisable variables.  The defaults will be sufficient for a local development environment, but must be updated for a production environment. 
+
+## Step 4 — Build Docker images
+
+```
+cd /var/lib/scratchpads2
+make build
+```
+
+## Step 5 — Run Docker images
+```
+make up
 ```
