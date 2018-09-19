@@ -1,6 +1,6 @@
 # Install Docker & Docker Compose - Centos 7
 
-## Step 1 — Installing Docker
+## Step 1 — Install Docker
 
 Install needed packages:
 
@@ -23,20 +23,20 @@ $ sudo yum install docker-ce
 Add your user to the docker group with the following command.
 
 ```
-sudo usermod -aG docker $(whoami)
+$ sudo usermod -aG docker $(whoami)
 ```
 
 Set Docker to start automatically at boot time:
 ```
-sudo systemctl enable docker.service
+$ sudo systemctl enable docker.service
 ```
 
 Finally, start the Docker service:
 ```
-sudo systemctl start docker.service
+$ sudo systemctl start docker.service
 ```
 
-## Step 2 — Installing Docker Compose
+## Step 2 — Install Docker Compose
 
 First, install python-pip as prerequisite:
 
