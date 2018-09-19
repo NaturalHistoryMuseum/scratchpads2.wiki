@@ -1,4 +1,4 @@
-# Install Docker (Centos 7)
+# Install Docker & Docker Compose - Centos 7
 
 ## Step 1 — Installing Docker
 
