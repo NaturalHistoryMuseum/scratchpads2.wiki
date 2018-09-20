@@ -1,1 +1,1 @@
-[Scratchpads - Edit and add references to a bibliography](https://vimeo.com/49372295]
+[Scratchpads - Edit and add references to a bibliography](https://vimeo.com/49372295)
