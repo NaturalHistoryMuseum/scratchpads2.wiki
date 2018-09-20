@@ -1,1 +1,1 @@
-[Scratchpads - Get and set up a scratchpad]https://vimeo.com/44443641)
+[Scratchpads - Get and set up a scratchpad](https://vimeo.com/44443641)
