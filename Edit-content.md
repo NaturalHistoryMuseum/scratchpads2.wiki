@@ -1,13 +1,13 @@
 Introduction
 ------------
 
-Content can either be edited by going to the respective [node](glossary-glossary-node) and clicking on the *Edit* tab or by using the [grid editor](glossary-glossary-grideditor) to update several nodes at once.
+Content can either be edited by going to the respective [node](glossary-glossary-node) and clicking on the *Edit* tab or by using the [grid editor](glossary#grid-editor) to update several nodes at once.
 
 Instructions
 ------------
 
-1.  Click *Content* in the [Admin menu](glossary-glossary-adminmenu)
-2.  Click *Grid* next to the [content type](glossary-glossary-content-type) you wish to edit
+1.  Click *Content* in the [Admin menu](glossary#admin-menu)
+2.  Click *Grid* next to the [content type](glossary#content-type) you wish to edit
 3.  You will see a matrix with a row for each node and columns for selected fields of this content type. The rows are ordered chronologically, with the most recent nodes at the top
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/GridEditor.jpg"  alt="" width="400" />
