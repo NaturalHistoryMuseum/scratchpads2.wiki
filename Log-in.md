@@ -5,7 +5,7 @@ The log in process for a training site differs a new Scratchpad that you have ap
 
 ### Logging in a new training site
 
-1.  Go to the *[URL](glossary-glossary-url)* of your training site
+1.  Go to the *[URL](glossary#url)* of your training site
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/Login1.jpg"  alt="" width="400" />
 
@@ -16,7 +16,7 @@ The log in process for a training site differs a new Scratchpad that you have ap
 
 4.  Accept the terms & conditions and save
 5.  Click on the “Hello username” link in the upper corner of the site to go to your user account
-6.  Click on the *Edit* tab to edit your account data but do not alter your [role](glossary-glossary-roles) or password
+6.  Click on the *Edit* tab to edit your account data but do not alter your [role](glossary#roles) or password
 7.  Save!
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/Useraccount.jpg"  alt="" width="400" />
