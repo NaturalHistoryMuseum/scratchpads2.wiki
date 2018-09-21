@@ -5,7 +5,7 @@ To import data into your Scratchpad they need to be in the correct format matchi
 
 ### Creating the template file
 
-1.  From the [Admin menu](glossary-glossary-adminmenu) go to *Content*
+1.  From the [Admin menu](glossary#admin-menu) go to *Content*
 2.  Click on *Import* next to the content type you want to create the template file for, e.g. Taxon description
 3.  Click on the *Download* link and open the file in Excel. You will see the different Scratchpad fields as column headers. Required fields are shown in Red
 
@@ -15,14 +15,14 @@ To import data into your Scratchpad they need to be in the correct format matchi
 
 ### Importing the filled template file
 
-1.  From the *[Admin menu](glossary-glossary-adminmenu)* go to *Content*
+1.  From the *[Admin menu](glossary#admin-menu)* go to *Content*
 2.  Click *Import* next to the content type into which you want to import data, e.g. Taxon description.
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/AdminTaxonDesc.jpg"  alt="" width="400" />
 
 3.  From the *Maximum number of rows* drop down menu select the option that best matches your file. (e.g. for a excel file with 3500 rows, choose 5000)
 4.  *Browse* for the file and click on the *Import* button
-5.  View your imported data by clicking on the respective tab for the content type in the [Main menu](glossary-glossary-mainmenu) or by clicking on *Content* in the [Admin menu](glossary-glossary-adminmenu) and then on *View* next to the respective content type
+5.  View your imported data by clicking on the respective tab for the content type in the [Main menu](glossary#main-menu) or by clicking on *Content* in the [Admin menu](glossary#admin-menu) and then on *View* next to the respective content type
 
 ### Other Important Information
 
