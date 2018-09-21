@@ -1,7 +1,7 @@
 Introduction
 ------------
 
-Content can either be edited by going to the respective [node](glossary-glossary-node) and clicking on the *Edit* tab or by using the [grid editor](glossary#grid-editor) to update several nodes at once.
+Content can either be edited by going to the respective [node](glossary#node) and clicking on the *Edit* tab or by using the [grid editor](glossary#grid-editor) to update several nodes at once.
 
 Instructions
 ------------
