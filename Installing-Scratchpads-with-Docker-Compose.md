@@ -19,7 +19,14 @@ git clone https://github.com/NaturalHistoryMuseum/scratchpads2.git /var/lib/scra
 
 ## Step 3 — Update environment variables
 
-Copy /var/lib/scratchpads2.env.template to /var/lib/scratchpads2/.env and set passwords and other sensitive or customisable variables.  The defaults will be sufficient for a local development environment, but must be updated for a production environment. 
+Copy /var/lib/scratchpads2/.env.template to /var/lib/scratchpads2/.env and set passwords and other sensitive or customisable variables.  
+
+```
+cp /var/lib/scratchpads2/.env.template /var/lib/scratchpads2/.env
+vi /var/lib/scratchpads2/.env
+```
+
+The defaults will be sufficient for a local development environment, but must be updated for a production environment. 
 
 Note: The path defined for APACHE_VOLUME_PATH much exist on the host machine before running the docker imags.
 
