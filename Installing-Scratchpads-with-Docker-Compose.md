@@ -30,15 +30,9 @@ The defaults will be sufficient for a local development environment, but must be
 
 Note: The path defined for APACHE_VOLUME_PATH much exist on the host machine before running the docker imags.
 
-## Step 4 — Build Docker images
-
+## Step 4 — Run Docker images
 ```
 cd /var/lib/scratchpads2
-make build
-```
-
-## Step 5 — Run Docker images
-```
 make up
 ```
 
