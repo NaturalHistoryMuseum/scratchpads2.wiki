@@ -1,4 +1,4 @@
-![](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/Import_specimens_excel.png)
+[![](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/Import_specimens_excel.png)](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/Import_specimens_excel.png)
 
 ### Instructions
 
