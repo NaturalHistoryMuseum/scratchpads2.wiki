@@ -1,4 +1,4 @@
-<img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/Import_specimens_excel.png" title="fig:List of imported taxon descriptions" alt="" width="400" />
+![](https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/Import_specimens_excel.png)
 
 ### Instructions
 
