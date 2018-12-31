@@ -21,3 +21,11 @@ Instructions
 4.  Click *Save*
 
 Having created a vocabulary you now need to add the list of terms (names). This can be done by either importing a classification through the external [Encyclopedia of Life](glossary-glossary-eol) service (see [Import a classification from EOL](import-a-classification-from-eol)) or by creating and importing your own classification (see [Import your own classification](import-your-own-classification)). Alternatively you can add terms one by one by clicking on *Add terms* when you are on the *Taxonomy* admin page or by using the taxonomic editor (*Edit terms*) (see [Edit a biological classification](edit-a-biological-classification)).
+
+Troubleshooting
+---------------
+#### Missing tab after creating classification 
+If after creating a classification and adding terms to it a tab does not appear for it in the main tab bar try clearing the caches:
+1. Login as an admin or maintainer level account
+2. Go to `http://<your_scratchpad_url>/#overlay=admin/config/development/clearcache`
+3. Click `Clear all caches` - this will take a number of seconds to complete (likely more than 30 seconds)
