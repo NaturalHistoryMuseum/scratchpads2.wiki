@@ -1,7 +1,7 @@
 ### Instructions
 
--   Click on <Structure> in the [Admin menu](admin-menu) and click on <Taxonomy> near the bottom.
--   Click on the <Add vocabulary> link.
+-   Click on `Structure` in the [Admin menu](admin-menu) and click on `Taxonomy` near the bottom.
+-   Click on the `Add vocabulary` link.
 
 
 -   Minimally enter the vocabulary name (Carnus) in the Vocabulary name field; you can also add a description of the taxonomy in the Description field. Under the content types pull down menu, note that you can choose which types of content to associate your taxonomy with. By default, all content types are checked.
