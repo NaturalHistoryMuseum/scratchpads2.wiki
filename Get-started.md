@@ -29,13 +29,5 @@ You can [sign up for a site](http://get.scratchpads.eu/) at our [scratchpads.eu 
 
 Once you have applied you should usually get an email within 15 minutes to confirm site creation and provide a one-time access link.
 
-If you have not received an email within a couple of hours check your spam/junk mail folders and if you still cannot find the confirmation email, please contact us.
-
-Creating your site
-------------------
-
-Exactly how you create your site will depend on its purpose.
-
-Most first-time users will find the [Basic Training course](introduction-to-basic-scratchpad-training-course) useful.
-
+If you have not received an email within a couple of hours check your spam/junk mail folders and if you still cannot find the confirmation email, please contact us at scratchpads@nhm.ac.uk.
 
