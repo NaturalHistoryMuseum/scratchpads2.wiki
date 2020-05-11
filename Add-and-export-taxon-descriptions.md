@@ -1,14 +1,14 @@
 Introduction
 ------------
 
-The [Taxon description](glossary-glossary-taxondescription) content type is based on TDWG's [SPM](glossary-glossary-spm) (Species Profile Model) standard.
+The [Taxon description](https://github.com/NaturalHistoryMuseum/scratchpads2/wiki/glossary#taxon-description) content type is based on TDWG's [SPM](https://github.com/NaturalHistoryMuseum/scratchpads2/wiki/glossary#spm) (Species Profile Model) standard.
 
 Instructions
 ------------
 
 ### Adding a taxon description with distribution map
 
-1.  Click *Content* in the [Admin menu](glossary-glossary-adminmenu)
+1.  Click *Content* in the [Admin menu](https://github.com/NaturalHistoryMuseum/scratchpads2/wiki/glossary#admin-menu)
 2.  Click *Add* next to *Taxon description*
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/AddDescription.jpg"  alt="" width="400" />
@@ -20,7 +20,7 @@ Instructions
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/AddDescriptionPolygon.jpg"  alt="" width="400" />
 
-7.  Click on the *+ Region* tab to select [TDWG regions](glossary-glossary-tdwgregions). Select the level of the region either by zooming in or out of the map or by clicking on the *Selecting by ... (Level ...)* field. Then click on the map to select the respective region of this level.
+7.  Click on the *+ Region* tab to select [TDWG regions](https://github.com/NaturalHistoryMuseum/scratchpads2/wiki/glossary#tdwg-regions). Select the level of the region either by zooming in or out of the map or by clicking on the *Selecting by ... (Level ...)* field. Then click on the map to select the respective region of this level.
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/AddDescriptionRegion.jpg"  alt="" width="400" />
 
