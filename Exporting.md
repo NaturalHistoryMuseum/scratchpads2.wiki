@@ -34,7 +34,7 @@ Darwin Core archive files can be used to automatically feed your data to other w
 
 #### Downloading the file
 
-1.  Open a new browser tab and enter the address of your scratchpad site adding */dhttps://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/wca.zip*. (E.g. xxxx.myspecies.info/dhttps://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/wca.zip)
+1.  Open a new browser tab and enter the address of your scratchpad site adding */dwca.zip*. (E.g. xxxx.myspecies.info/dwca.zip)
 2.  You will be prompted to download a .zip file. Accept and save in your local or network disk
 
 Please note that DwC-A files are not human readable, they are built to allow the sharing and re-use of biodiversity related information between machines over the web. You can use this archive file to contribute your scratchpad data to other Biodiversity information services like EOL or GBIF.
