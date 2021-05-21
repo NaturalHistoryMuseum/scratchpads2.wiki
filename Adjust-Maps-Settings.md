@@ -28,3 +28,11 @@ When modifying a content type, you are able to override the side-wide clustering
 # Convex hull
 
 When modifying a content type, you can set whether a point field uses a convex hull to display its data. This does not affect the map when editing the data points, but does for users viewing the data.
+
+# Maps on species pages
+
+Location data from the taxon description entry will be displayed on a map on the **Descriptions** tab.
+
+Location data from an associated specimen or observation record will be displayed on the **Maps** tab.
+
+Tabs can be disabled from taxonomy settings: `structure` > `taxonomy` > your taxonomy name > `edit`.
