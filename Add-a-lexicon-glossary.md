@@ -44,7 +44,7 @@ Having created a vocabulary you now need to add the list of terms. This can be d
 
     <img src="https://github.com/NaturalHistoryMuseum/scratchpads-help-files/raw/master/files/LexiconPath.jpg"  alt="" width="400" />
 
-8.  Click on the *Path, titles and intros* tab to change the URL path to something like “glossary”. If you want a link to the main glossary page to appear in the [Main menu](glossary-glossary-mainmenu) you need to create a menu item separately (see [Customize menus](customize-menus)).
+8.  Click on the *Page settings* tab to change the URL path to something like “glossary”. If you want a link to the main glossary page to appear in the [Main menu](glossary-glossary-mainmenu) you need to create a menu item separately (see [Customize menus](customize-menus)).
 9.  Add an introduction text
 10. Click *Save*
 
