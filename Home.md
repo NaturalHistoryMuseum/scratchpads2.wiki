@@ -21,6 +21,12 @@ How to set up your development environment.
 
 [[Debugging-Docker-with-Xdebug|Debugging-Docker-with-Xdebug]]
 
+Notes:
+
+## To import a database into Docker
+
+cat ../wallace.sql | docker exec -i scratchpads.apache drush sql-cli
+
 ### Production environment
 
 [[Install Docker and Docker Compose (Centos 7)|Install Docker and Docker Compose (Centos 7)]]
