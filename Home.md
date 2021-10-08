@@ -17,6 +17,8 @@ How to set up your development environment.
 
 [[Installing-Scratchpads-with-Docker-Compose|Installing-Scratchpads-with-Docker-Compose]]
 
+[[Debugging-Docker-with-Xdebug|Debugging-Docker-with-Xdebug]]
+
 ### Production environment
 
 [[Install Docker and Docker Compose (Centos 7)|Install Docker and Docker Compose (Centos 7)]]
