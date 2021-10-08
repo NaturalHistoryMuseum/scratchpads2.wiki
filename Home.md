@@ -1,17 +1,17 @@
-Welcome to the Scratchpads development wiki!
+# Welcome to the Scratchpads development wiki!
 
 This wiki is for instructions and help files, for those developing the Scratchpads code base.
 
-# Installing & running Scratchpads
+## Installing & running Scratchpads
 
-## Development environment
+### Development environment
 
 How to set up your development environment.
 
-### DDEV
+#### DDEV
 
-### Docker
+#### Docker
 
-## Proudction environment
+### Proudction environment
 
 Docker is included to run Scratchpads in production.
