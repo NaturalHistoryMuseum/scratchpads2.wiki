@@ -2,7 +2,7 @@
 
 This wiki is for instructions and help files, for those developing the Scratchpads code base.
 
-For instructions on using a Scratchpads, please see [https://scratchpads.readthedocs.io/en/latest/]
+For instructions on using a Scratchpads, please see [[https://scratchpads.readthedocs.io/en/latest/]]
 
 ## Installing & running Scratchpads
 
