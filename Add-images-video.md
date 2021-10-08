@@ -1,1 +1,0 @@
-[Scratchpads - Add images](https://vimeo.com/50368824)

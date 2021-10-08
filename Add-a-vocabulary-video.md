@@ -1,1 +1,0 @@
-[Scratchpads - Add a vocabulary](https://vimeo.com/46604830)

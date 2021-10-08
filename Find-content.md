@@ -1,2 +1,0 @@
-See [Searching](searching)
-

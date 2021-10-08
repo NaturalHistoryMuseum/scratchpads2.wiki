@@ -1,1 +1,0 @@
-[Scratchpads - Edit a page](https://vimeo.com/46080240)

@@ -1,1 +1,0 @@
-[Scratchpads - Edit a biological classification](https://vimeo.com/48007168)

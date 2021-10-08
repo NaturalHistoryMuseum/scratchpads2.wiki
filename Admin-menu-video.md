@@ -1,1 +1,0 @@
-[Scratchpads - Admin menu](https://vimeo.com/43024619)

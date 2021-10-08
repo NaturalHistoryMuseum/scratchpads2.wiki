@@ -1,1 +1,0 @@
-**The character editor has been removed from Scratchpads2 and will be re-added at some point in the future**
