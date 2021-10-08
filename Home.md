@@ -15,6 +15,8 @@ How to set up your development environment.
 
 #### Docker
 
+[[Installing-Scratchpads-with-Docker-Compose|Installing-Scratchpads-with-Docker-Compose]]
+
 ### Production environment
 
 [[Install Docker and Docker Compose (Centos 7)|Install Docker and Docker Compose (Centos 7)]]
