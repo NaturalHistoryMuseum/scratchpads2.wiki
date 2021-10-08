@@ -10,8 +10,11 @@ How to set up your development environment.
 
 #### DDEV
 
+[[DDEV|DDEV]]
+
+
 #### Docker
 
-### Proudction environment
+### Production environment
 
-Docker is included to run Scratchpads in production.
+[[Install Docker and Docker Compose (Centos 7)|Install Docker and Docker Compose (Centos 7)]]
