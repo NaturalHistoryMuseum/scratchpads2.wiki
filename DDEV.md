@@ -44,6 +44,12 @@ Error like: 'docker not found' or 'Docker command can't connect to Docker daemon
 2 - https://superuser.com/a/345051
 
 
+## Import database
+
+```
+ddev import-db < dump.sql
+```
+
 ### problem:
 
 Importing database dump fails with either or both of the below errors:
