@@ -113,7 +113,7 @@ Save file. And restart ddev so that the changes are picked up.
 
 `ddev restart`
 
-Note for future that this change will already appear in master in a future release, which will mean these steps not necessary, but still worth documenting here.
+Note for future that this change will already appear in master in a future release, which will mean these steps not required to be done manually because in future they will already be in the code in git. But still worth documenting here the solution.
 
 #### credits:
 
