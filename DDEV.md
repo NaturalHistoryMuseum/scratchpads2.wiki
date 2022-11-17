@@ -79,3 +79,43 @@ SET @@global.innodb_large_prefix = 1;
 set global innodb_file_format = BARRACUDA;
 set global innodb_large_prefix = ON;
 ```
+
+#### credits:
+
+- Pantheon ddev pull fails after download, during import. https://github.com/drud/ddev/issues/670#issuecomment-385775366 (which allows at least one of the "global" settings to be set)
+- https://stackoverflow.com/a/22873006/227926 (which gets past the first error (1) mentioned above)
+- https://stackoverflow.com/a/35203441/227926 (which got past the second error (2) mentioned above)
+
+### problem:
+
+An error like one of the following when importing a copy of a site db into your local personal setup:
+
+`Database error: data inserted in one transaction is greater than 10% of redo log size`
+
+`ERROR 1118 (42000) at line 3384: The size of BLOB/TEXT data inserted in one transaction is greater than 10% of redo log size. Increase the redo log size using innodb_log_file_size.`
+
+#### solution:
+
+Set `innodb_log_file_size=256M` for database
+
+#### steps:
+
+Add a `.cfg` file under `.ddev` folder in Scratchpads 2 git source tree, call it `innodb_log_file_size.cnf`. The path to it in Scratchpads git source should therefore be: `.ddev/mysql/innodb_log_file_size.cnf`
+
+Inside `innodb_log_file_size.cnf` put the following lines:
+
+```
+[mysqld]
+innodb_log_file_size=256M
+```
+
+Save file. And restart ddev so that the changes are picked up.
+
+`ddev restart`
+
+Note for future that this change will already appear in master in a future release, which will mean these steps not necessary, but still worth documenting here.
+
+#### credits:
+
+- https://stackoverflow.com/a/47799028/227926 for `.cfg` contents
+- https://ddev.readthedocs.io/en/latest/users/extend/customization-extendibility/#custom-mysqlmariadb-configuration-mycnf for where, for ddev specifically, to actually put this setting so that database in ddev environment will "see" it and apply the setting.
